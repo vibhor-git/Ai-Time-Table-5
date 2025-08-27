@@ -746,9 +746,16 @@ body {
     min-height: 40px;
 }
 
-.off-cell {
-    background-color: #ffffff !important;
-    color: #000 !important;
+.empty-cell {
+    background-color: #f8f9fa !important;
+    color: #6c757d !important;
+    font-size: 0.7rem;
+    border: 1px dashed #dee2e6 !important;
+}
+
+.free-cell {
+    background-color: #e8f5e8 !important;
+    color: #155724 !important;
     font-weight: bold;
     font-size: 0.7rem;
 }

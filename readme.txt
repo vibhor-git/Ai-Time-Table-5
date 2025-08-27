@@ -1,4 +1,15 @@
+python -m ensurepip --upgrade
+python -m pip install --upgrade 
+ python -m pip install flask flaspg2-binary reportlab email-validator
+ 
+```
+python main.py
+```
+
+
 # AI TIMETABLE GENERATOR - LOCAL SETUP GUIDE
+
+
 
 ## OVERVIEW
 This is a Flask-based web application for educational institutions to create, manage, and export automated timetables. The system generates course-wise and class/section-wise schedules with advanced features like teacher conflict resolution, lab scheduling, and PDF/Excel export.
@@ -18,6 +29,7 @@ This is a Flask-based web application for educational institutions to create, ma
 Open terminal/command prompt in the project folder and run:
 
 ```
+python -m venv venv
 pip install flask flask-cors flask-sqlalchemy gunicorn openpyxl psycopg2-binary reportlab email-validator
 ```
 
@@ -44,6 +56,11 @@ export SESSION_SECRET=your-secret-key-here
 ## RUNNING THE APPLICATION
 
 ### Method 1: Using Python directly
+
+python -m ensurepip --upgrade
+python -m pip install --upgrade 
+ python -m pip install flask flaspg2-binary reportlab email-validator
+
 ```
 python main.py
 ```
